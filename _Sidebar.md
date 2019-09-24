@@ -2,7 +2,7 @@
 ### Pytest and Related
 ### Flask
 ### Linux and Linux Networking
-* DH[DHCP](Linux Networking)CP
+* [DHCP](https://github.com/superbadca/Tech-Learning/blob/master/Linux%20Networking)
 * DNS
 
 ### Docker
