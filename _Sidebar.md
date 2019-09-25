@@ -3,7 +3,7 @@
 ### Flask
 ### Linux Networking
 * [DHCP](https://github.com/superbadca/Tech-Learning/blob/master/Linux%20Networking)
-* DNS
+* [DNS](https://github.com/superbadca/Tech-Learning/blob/master/DNS)
 
 ### Docker
 ### Selenium
