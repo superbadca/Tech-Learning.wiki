@@ -10,3 +10,14 @@
 ### Docker
 ### Selenium
 ### Other test frameworks
+### Future Features and Skills
+* Workflow from Github to Dockerhub to DigitalOcean
+* Integrate with Jenkins
+* Integrate with Jira
+* Automated Cross-browser script testing
+* Move to Chromebook Development with DigitalOcean
+* Bash scripting
+* Python Network Testing
+* Cloud Voice 
+
+
