@@ -1,1 +1,1 @@
-Welcome to the Tech-Learning wiki!
+The wiki collects notes on technologies related to my automated testing project.
