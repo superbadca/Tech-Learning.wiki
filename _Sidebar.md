@@ -12,9 +12,13 @@
 ### Docker
 ### Selenium
 ### [Other Test Frameworks and Tools](https://github.com/superbadca/Tech-Learning/blob/master/Other%20Test%20Frameworks)
+### Resources
+* Linux Academy Networking and Troubleshooting
+* Linux Academy Networking Fundamentals
 ### Future Features and Skills
 * Workflow from Github to Dockerhub to DigitalOcean
 * Integrate with Jenkins
+
 * Integrate with Jira
 * Automated Cross-browser script testing
 * Move to Chromebook Development with DigitalOcean
