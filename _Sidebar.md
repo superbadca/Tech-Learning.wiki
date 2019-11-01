@@ -10,6 +10,12 @@
 * [NetworkManager]
 
 ### Docker
+* [Overview]
+* [Building Images]
+* [Running Containers]
+* [Docker Volumes]
+* [Docker Networking]
+
 ### Selenium
 ### [Other Test Frameworks and Tools](https://github.com/superbadca/Tech-Learning/blob/master/Other%20Test%20Frameworks)
 ### Resources
@@ -20,7 +26,7 @@
 * Integrate with Jenkins
 
 * Integrate with Jira
-* Automated Cross-browser script testing
+* Automated Cross-browser scripting testing
 * Move to Chromebook Development with DigitalOcean
 * Bash scripting
 * Python Network Testing
